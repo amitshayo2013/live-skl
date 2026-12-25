@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="he"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="robots" content="noindex,nofollow"><title>Live SKL overlay</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:transparent}iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:transparent}</style></head>
+<body><iframe id="f" allowtransparency="true"></iframe>
+<script>(function(){var q=new URLSearchParams(location.search),z=parseInt(q.get("z"),10)||540;q.delete("z");q.set("emb","1");var f=document.getElementById("f");f.src="index.html?"+q.toString();
+function fit(){var w=innerWidth,h=innerHeight,a=w/h,W,H;if(a>=1){H=z;W=Math.round(z*a)}else{W=z;H=Math.round(z/a)}f.style.width=W+"px";f.style.height=H+"px";f.style.transform="scale("+(w/W)+")"}
+fit();addEventListener("resize",fit)})();</script></body></html>
